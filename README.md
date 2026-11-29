@@ -60,7 +60,7 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
 </div>
 
 <div align="center">
-  <a href="https://github.com/LucAetheryn/Lucky-praditya"><img src="assets/projects/personal.svg" width="100%" alt="Lucky Praditya personal project"></a>
+  <a href="https://lucaetheryn.github.io/lucky-praditya/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAb21jcAV5fsBleHRuA2FlbQIxMQBwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp7dEcfi9RstJzuDoKOFm6-D6c5kG_rYVM1ZLIx8UAvyET56fM8XXzzPkcDVr_aem_0wnOXxbgsuyTsOojNfOqBA"><img src="assets/projects/personal.svg" width="100%" alt="Lucky Praditya personal project"></a>
 </div>
 
 <div align="center">
@@ -73,13 +73,13 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
 I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These projects belong to the organization, separate from my personal project.
 
 <div align="center">
-  <a href="https://github.com/StellarUniverse"><img src="assets/projects/stellar-universe.svg" width="48%" alt="Stellar Universe"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/projects/lumora.svg" width="48%" alt="LUMORA"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/projects/nuvio-finance.svg" width="48%" alt="Nuvio Finance"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/projects/after.svg" width="48%" alt="AFTER"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/projects/ridelink.svg" width="48%" alt="RideLink"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/projects/visora.svg" width="48%" alt="VISORA"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/projects/safaa.svg" width="48%" alt="SAFaa"></a>
+  <img src="assets/projects/stellar-universe.svg" width="48%" alt="Stellar Universe — in development">
+  <img src="assets/projects/lumora.svg" width="48%" alt="LUMORA — in development">
+  <a href="https://nuvio-finance-lnvy722ch-stellar-universe.vercel.app/?utm_source=chatgpt.com"><img src="assets/projects/nuvio-finance.svg" width="48%" alt="Nuvio Finance prototype"></a>
+  <a href="https://after.maxmunz905.workers.dev/"><img src="assets/projects/after.svg" width="48%" alt="AFTER"></a>
+  <img src="assets/projects/ridelink.svg" width="48%" alt="RideLink — in development">
+  <img src="assets/projects/visora.svg" width="48%" alt="VISORA — in development">
+  <a href="https://safaa.maxmunz905.workers.dev/"><img src="assets/projects/safaa.svg" width="48%" alt="SAFaa"></a>
 </div>
 
 <div align="center">
