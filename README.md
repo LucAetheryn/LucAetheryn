@@ -6,9 +6,10 @@
   <sub>VISUAL THINKING &nbsp; / &nbsp; DIGITAL MAKING &nbsp; / &nbsp; CONTINUOUS LEARNING</sub>
 </div>
 
----
+<div align="center">
+  <img src="assets/line.svg" width="100%" alt="">
+</div>
 
-## About
 
 <div align="center">
   <picture>
@@ -28,7 +29,9 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
 - AI-assisted workflows, rapid prototyping, and creative engineering.
 - Building independent digital products through thoughtful iteration.
 
----
+<div align="center">
+  <img src="assets/line.svg" width="100%" alt="">
+</div>
 
 <div align="center">
   <picture>
@@ -45,7 +48,9 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
   <img src="assets/profile/journey/timeline.svg" width="100%" alt="Learning and creative practice timeline">
 </div>
 
----
+<div align="center">
+  <img src="assets/line.svg" width="100%" alt="">
+</div>
 
 <div align="center">
   <picture>
@@ -77,7 +82,9 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
   <a href="https://github.com/StellarUniverse"><img src="assets/projects/safaa.svg" width="48%" alt="SAFaa"></a>
 </div>
 
----
+<div align="center">
+  <img src="assets/line.svg" width="100%" alt="">
+</div>
 
 <div align="center">
   <picture>
@@ -95,12 +102,15 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
 </div>
 
 <div align="center">
-<picture>
+  <picture>
     <source media="(max-width: 600px)" srcset="assets/marquee/mobile.svg">
     <img src="assets/marquee/dekstop.svg" width="100%" alt="Technology and Creative Tools Marquee">
   </picture>
 </div>
----
+
+<div align="center">
+  <img src="assets/line.svg" width="100%" alt="">
+</div>
 
 <div align="center">
   <picture>
@@ -110,13 +120,15 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
 </div>
 
 <div align="center">
-    <picture>
+  <picture>
     <source media="(max-width: 600px)" srcset="assets/ai-toolbox/mobile.svg">
     <img src="assets/ai-toolbox/dekstop.svg" width="100%" alt="AI Toolbox">
   </picture>
 </div>
 
----
+<div align="center">
+  <img src="assets/line.svg" width="100%" alt="">
+</div>
 
 <div align="center">
   <picture>
@@ -133,8 +145,9 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
   <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/main/profile-summary-card-output/tokyonight/4-productive-time.svg" width="100%" alt="Productive time">
 </div>
 
----
-## Contribution Arcade
+<div align="center">
+  <img src="assets/line.svg" width="100%" alt="">
+</div>
 
 <div align="center">
   <img src="assets/header/arcade/dekstop.svg" width="100%" alt="Contribution Arcade">
@@ -159,9 +172,9 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
 
 <sub>Contribution Snake, Pac-Man, Breakout, and the 3D contribution landscape are generated automatically by GitHub Actions.</sub>
 
----
-
-## Connect
+<div align="center">
+  <img src="assets/line.svg" width="100%" alt="">
+</div>
 
 <div align="center">
   <a href="https://github.com/LucAetheryn"><img src="https://img.shields.io/badge/GitHub-201C19?style=for-the-badge&logo=github&logoColor=CABFB3" alt="GitHub"></a>
@@ -172,6 +185,7 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
   &nbsp;
   <a href="https://www.linkedin.com/in/luckypraditya/"><img src="https://img.shields.io/badge/LinkedIn-201C19?style=for-the-badge&logo=linkedin&logoColor=CABFB3" alt="LinkedIn"></a>
 </div>
+
 <div align="center">
   <img src="assets/social/connect-header.svg" width="100%" alt="Connect across platforms">
 </div>
