@@ -17,16 +17,16 @@
   </picture>
 </div>
 
-Hello, I'm **Lucky Praditya** — a Visual & AI Engineer Enthusiast interested in the intersection of visual design, technology, and AI.
+Hello, I'm **Lucky Praditya** — a Visual & AI Engineer Enthusiast exploring the intersection of visual design, technology, and AI.
 
-I enjoy translating ideas into visual identities, interfaces, and digital products. My process moves between creative direction, UI/UX exploration, frontend development, and AI-assisted experimentation.
+I translate ideas into visual identities, interfaces, and digital products. My process moves between creative direction, UI/UX exploration, frontend development, and AI-assisted experimentation.
 
-I'm also the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**, the organization where my other product and technology projects are developed.
+I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. My personal work is presented separately from projects developed within the organization.
 
-- Exploring visual design and digital brand experiences.
-- Building interfaces and independent digital products.
-- Experimenting with AI-assisted workflows and rapid prototyping.
-- Learning by making, testing, and refining.
+- Visual design and digital brand experiences.
+- Frontend development and product interface implementation.
+- AI-assisted workflows, rapid prototyping, and creative engineering.
+- Building independent digital products through thoughtful iteration.
 
 <div align="center">
   <picture>
@@ -44,30 +44,31 @@ I'm also the **Founder of [Stellar Universe](https://github.com/StellarUniverse)
     <source media="(max-width: 600px)" srcset="assets/mobile/projects.svg">
     <img src="assets/desktop/projects.svg" width="100%" alt="Personal and organization projects">
   </picture>
-  <img src="assets/project-cards.svg" width="100%" alt="One personal project and seven Stellar Universe organization projects">
 </div>
 
 ### Personal Project
 
-| Project | Focus |
-|---|---|
-| [Lucky Praditya](https://github.com/LucAetheryn/lucky-praditya) | Personal portfolio, identity, and digital presence |
+<div align="center">
+  <a href="https://github.com/LucAetheryn/LucAetheryn">
+    <img src="assets/project-personal.svg" width="100%" alt="Open Lucky Praditya personal project">
+  </a>
+</div>
 
-### Stellar Universe Organization
+### Stellar Universe — Organization Projects
 
-The following projects belong to [Stellar Universe](https://github.com/StellarUniverse), where I serve as Founder.
+I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These seven projects belong to the organization, not my personal-project category. Each card links to its available official destination; projects without a verified individual repository link to the organization profile.
 
-| Project | Focus |
-|---|---|
-| Stellar Universe | Creative technology ecosystem and portfolio |
-| LUMORA | Personal Life Operating System |
-| [Nuvio Finance](https://github.com/StellarUniverse/nuvio-finance) | Personal Finance OS |
-| [AFTER](https://github.com/StellarUniverse/after) | Private personal life archive |
-| RideLink | Smart riding and convoy ecosystem |
-| VISORA | Optical management system |
-| [SAFaa](https://github.com/StellarUniverse/safaa) | Islamic lifestyle companion |
+<div align="center">
+  <a href="https://github.com/StellarUniverse"><img src="assets/project-stellar-universe.svg" width="100%" alt="Open Stellar Universe"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/project-lumora.svg" width="100%" alt="Open LUMORA project at Stellar Universe"></a>
+  <a href="https://github.com/StellarUniverse/nuvio-finance"><img src="assets/project-nuvio-finance.svg" width="100%" alt="Open Nuvio Finance"></a>
+  <a href="https://github.com/StellarUniverse/after"><img src="assets/project-after.svg" width="100%" alt="Open AFTER"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/project-ridelink.svg" width="100%" alt="Open RideLink project at Stellar Universe"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/project-visora.svg" width="100%" alt="Open VISORA project at Stellar Universe"></a>
+  <a href="https://github.com/StellarUniverse/safaa"><img src="assets/project-safaa.svg" width="100%" alt="Open SAFaa"></a>
+</div>
 
-<sub>Project development status may vary. Organization projects are presented separately from my personal project.</sub>
+<sub>Individual destination links are used only where the repository URL is established in this profile. The remaining cards lead to the official Stellar Universe organization rather than an unverified URL.</sub>
 
 ---
 
@@ -80,11 +81,11 @@ The following projects belong to [Stellar Universe](https://github.com/StellarUn
   </picture>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/mobile/matrix.svg">
-    <img src="assets/desktop/matrix.svg" width="100%" alt="Technology stack matrix">
+    <img src="assets/desktop/matrix.svg" width="100%" alt="Technology stack matrix with brand marks">
   </picture>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/mobile/marquee.svg">
-    <img src="assets/desktop/marquee.svg" width="100%" alt="Animated technology and creative tools marquee">
+    <img src="assets/desktop/marquee.svg" width="100%" alt="Animated technology logo marquee">
   </picture>
 </div>
 
@@ -92,9 +93,9 @@ The following projects belong to [Stellar Universe](https://github.com/StellarUn
 
 **Frontend** · React · Vite · Next.js · Tailwind CSS · Node.js
 
-**Platforms & tools** · Firebase · Supabase · Cloudinary · GitHub · Replit · VS Code
+**Platforms** · Firebase · Supabase · Cloudinary · GitHub · Replit · VS Code
 
-**Creative** · Figma · Photoshop · Illustrator · After Effects · Canva · Blender · CapCut
+**Creative** · Figma · Photoshop · Illustrator · After Effects · Canva · Blender · CapCut · Alight Motion
 
 ---
 
@@ -107,14 +108,14 @@ The following projects belong to [Stellar Universe](https://github.com/StellarUn
   </picture>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/mobile/ai-orbit.svg">
-    <img src="assets/desktop/ai-orbit.svg" width="100%" alt="AI tools orbit around human direction">
+    <img src="assets/desktop/ai-orbit.svg" width="100%" alt="AI workflow tools and human direction">
   </picture>
 </div>
 
-- **ChatGPT** — product thinking, requirements, prompt writing, and problem-solving.
+- **ChatGPT** — product thinking, requirements, prompt writing, architecture exploration, and problem-solving.
 - **Google Gemini** — visual research, reference analysis, and creative exploration.
-- **Google Stitch** — UI/UX exploration and interface references.
-- **Replit Agent** — implementation support, iteration, and debugging.
+- **Google Stitch** — UI/UX exploration, screen generation, and visual references.
+- **Replit Agent** — implementation support, feature iteration, and debugging.
 
 *Explore → Prototype → Refine → Build.*
 
@@ -142,9 +143,9 @@ The following projects belong to [Stellar Universe](https://github.com/StellarUn
     <img src="assets/desktop/arcade.svg" width="100%" alt="Contribution arcade">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucAetheryn/LuckyPraditya/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LucAetheryn/LuckyPraditya/output/github-snake.svg">
-    <img src="https://raw.githubusercontent.com/LucAetheryn/LuckyPraditya/output/github-snake.svg" width="100%" alt="GitHub contribution snake">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake.svg">
+    <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake.svg" width="100%" alt="GitHub contribution snake">
   </picture>
 </div>
 
@@ -157,10 +158,10 @@ The following projects belong to [Stellar Universe](https://github.com/StellarUn
     <source media="(max-width: 600px)" srcset="assets/mobile/connect.svg">
     <img src="assets/desktop/connect.svg" width="100%" alt="Connect with Lucky Praditya">
   </picture>
-  <a href="https://github.com/LucAetheryn"><img src="assets/social-github.svg" width="48%" alt="GitHub"></a>
-  <a href="https://www.instagram.com/lucky.praditya"><img src="assets/social-instagram.svg" width="48%" alt="Instagram"></a>
-  <a href="https://www.tiktok.com/@lucky.pradityaaa"><img src="assets/social-tiktok.svg" width="48%" alt="TikTok"></a>
-  <a href="https://www.linkedin.com/in/luckypraditya/"><img src="assets/social-linkedin.svg" width="48%" alt="LinkedIn"></a>
+  <a href="https://github.com/LucAetheryn"><img src="assets/social-github.svg" width="48%" alt="Visit GitHub profile"></a>
+  <a href="https://www.instagram.com/lucky.praditya"><img src="assets/social-instagram.svg" width="48%" alt="Visit Instagram profile"></a>
+  <a href="https://www.tiktok.com/@lucky.pradityaaa"><img src="assets/social-tiktok.svg" width="48%" alt="Visit TikTok profile"></a>
+  <a href="https://www.linkedin.com/in/luckypraditya/"><img src="assets/social-linkedin.svg" width="48%" alt="Visit LinkedIn profile"></a>
 </div>
 
 <div align="center">
