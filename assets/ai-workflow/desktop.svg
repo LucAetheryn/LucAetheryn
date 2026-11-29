@@ -48,7 +48,7 @@
 </defs>
 
 <rect width="1200" height="744" rx="24" fill="url(#bg)" stroke="#51483f"/>
-<text x="42" y="46" fill="#9B9085" font-family="monospace" font-size="13" letter-spacing="4">LUC AETHERYN / PERSONAL TOOLKIT</text>
+<text x="42" y="46" fill="#9B9085" font-family="monospace" font-size="13" letter-spacing="4">LUCKY PRADITYA / PERSONAL TOOLKIT</text>
 <text x="42" y="92" fill="#CABFB3" font-family="Arial,sans-serif" font-size="34" font-weight="700">TECHNOLOGY &amp; CREATIVE STACK</text>
 <path d="M42 114H1158" stroke="#51483f" stroke-width="4" stroke-linecap="round"/>
 <path d="M42 114H1158" stroke="url(#flow)" stroke-width="3" stroke-dasharray="18 16" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-136" dur="4s" repeatCount="indefinite"/></path>
