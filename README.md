@@ -67,23 +67,11 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
 ## Technology Stack
 
 <div align="center">
-  <img src="assets/technology/stack.svg" width="100%" alt="Animated technology constellation">
-  <p><sub>THE TOOLKIT IS ALWAYS EVOLVING · SELECTED TECHNOLOGIES</sub></p>
-  <marquee behavior="scroll" direction="left" scrollamount="5">
-    <img src="https://skillicons.dev/icons?i=ts,js,html,css,python,java,lua,react,vite,nextjs,tailwind,nodejs" alt="Programming and frontend technology logos">
-  </marquee>
-  <marquee behavior="scroll" direction="right" scrollamount="4">
-    <img src="https://skillicons.dev/icons?i=firebase,supabase,github,replit,vscode,figma,ps,ai,ae,canva,blender,pr" alt="Platform and creative software logos">
-  </marquee>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/ai-workflow/mobile.svg">
+    <img src="assets/ai-workflow/desktop.svg" width="100%" alt="Technology and AI workflow visual">
+  </picture>
 </div>
-
-**Languages** · TypeScript · JavaScript · HTML · CSS · Python · Java · Lua
-
-**Frontend** · React · Vite · Next.js · Tailwind CSS · Node.js
-
-**Platforms** · Firebase · Supabase · Cloudinary · GitHub · Replit · VS Code
-
-**Creative** · Figma · Photoshop · Illustrator · After Effects · Canva · Blender · CapCut · Alight Motion
 
 ---
 
