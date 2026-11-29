@@ -4,8 +4,6 @@
 
 <div align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/mobile/break.svg">
-    <img src="assets/break.svg" alt="Ideas to Design to Build" width="100%">
   </picture>
 </div>
 
@@ -14,9 +12,9 @@
 <div align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/mobile/about.svg">
-    <img src="assets/section/about.svg" alt="About Lucky Praditya" width="100%">
+    <img src="assets/desktop/about.svg" alt="About Lucky Praditya" width="100%">
   </picture>
-  <img src="assets/desk.svg" alt="Creative workspace" width="100%">
+  <img src="assets/desktop/toolkit.svg" alt="Creative workspace" width="100%">
 </div>
 
 Hello! I'm **Lucky Praditya** — a Visual & AI Engineer Enthusiast exploring the intersection of design, technology, and AI.
@@ -43,7 +41,7 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
 <div align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/mobile/journey.svg">
-    <img src="assets/section/journey.svg" alt="Personal evolution journey: Discover, Learn, Experiment, Create, Evolve" width="100%">
+    <img src="assets/desktop/journey.svg" alt="Personal evolution journey: Discover, Learn, Experiment, Create, Evolve" width="100%">
   </picture>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/mobile/timeline.svg">
@@ -58,7 +56,7 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
 <div align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/mobile/projects.svg">
-    <img src="assets/section/projects.svg" alt="Personal and organization projects" width="100%">
+    <img src="assets/desktop/projects.svg" alt="Personal and organization projects" width="100%">
   </picture>
 </div>
 
@@ -66,7 +64,7 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
 
 <div align="center">
   <a href="https://github.com/LucAetheryn/Lucky-praditya">
-    <img src="assets/projects/lucky-praditya.svg" width="100%" alt="Lucky Praditya — Personal Connection Hub">
+    <img src="assets/project-personal.svg" width="100%" alt="Lucky Praditya — Personal Connection Hub">
   </a>
 </div>
 
@@ -75,13 +73,13 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
 I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). The following projects are organization projects, separate from my personal project.
 
 <div align="center">
-  <a href="https://github.com/StellarUniverse"><img src="assets/projects/stellar-universe.svg" width="48%" alt="Stellar Universe"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/projects/lumora.svg" width="48%" alt="LUMORA"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/projects/nuvio-finance.svg" width="48%" alt="Nuvio Finance"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/projects/after.svg" width="48%" alt="AFTER"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/projects/ridelink.svg" width="48%" alt="RideLink"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/projects/visora.svg" width="48%" alt="VISORA"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/projects/safaa.svg" width="48%" alt="SAFaa"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/project-stellar-universe.svg" width="48%" alt="Stellar Universe"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/project-lumora.svg" width="48%" alt="LUMORA"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/project-nuvio-finance.svg" width="48%" alt="Nuvio Finance"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/project-after.svg" width="48%" alt="AFTER"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/project-ridelink.svg" width="48%" alt="RideLink"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/project-visora.svg" width="48%" alt="VISORA"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/project-safaa.svg" width="48%" alt="SAFaa"></a>
 </div>
 
 ---
@@ -90,8 +88,8 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). The f
 
 <div align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/mobile/stack.svg">
-    <img src="assets/section/stack.svg" alt="Technology stack" width="100%">
+    <source media="(max-width: 600px)" srcset="assets/mobile/toolkit.svg">
+    <img src="assets/desktop/toolkit.svg" alt="Technology stack" width="100%">
   </picture>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/mobile/tech-stack-matrix.svg">
