@@ -1,69 +1,106 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Lucky Praditya — Visual & AI Engineer Enthusiast" width="100%">
+  <img src="assets/Banner_Lucky_Praditya.svg" alt="Lucky Praditya — Visual & AI Engineer Enthusiast" width="100%">
+  <sub>VISUAL THINKING &nbsp; / &nbsp; DIGITAL MAKING &nbsp; / &nbsp; CONTINUOUS LEARNING</sub>
 </div>
 
-<div align="center">
-  <img src="assets/about.svg" alt="About Lucky Praditya" width="100%">
-</div>
+---
 
-## Hello, I'm Lucky 👋
+## About
 
-I'm a creative technologist interested in the space where **visual design, frontend development, and AI-assisted creation** meet.
+<div align="center"><img src="assets/about.svg" width="100%" alt="About me"></div>
 
-I like shaping ideas into visual systems, interfaces, and digital experiences. I move between sketching, designing, prototyping, and coding—learning by making and improving through iteration.
+Hello, I'm **Lucky Praditya** — a Visual & AI Engineer Enthusiast interested in the intersection of visual design, technology, and AI.
 
-- 🎨 Visual identity, UI design, and digital storytelling
-- 💻 Frontend development and interactive web experiences
-- 🧠 AI-assisted ideation, research, and creative workflows
-- 🚀 Independent projects built from curiosity
+I enjoy translating ideas into visual identities, interfaces, and digital products. My process moves between creative direction, UI/UX exploration, frontend development, and AI-assisted experimentation.
 
-## Selected work
+- Exploring visual design and digital brand experiences.
+- Building interfaces and independent digital products.
+- Experimenting with AI-assisted workflows and rapid prototyping.
+- Learning by making, testing, and refining.
 
-<div align="center">
-  <img src="assets/projects.svg" alt="Selected project areas" width="100%">
-</div>
+<div align="center"><img src="assets/journey.svg" width="100%" alt="Discover, design, build, evolve"></div>
 
-| Project | What I'm exploring |
+---
+
+## Selected Projects
+
+<div align="center"><img src="assets/projects.svg" width="100%" alt="Projects and experiments"></div>
+
+| Project | Focus |
 |---|---|
-| **Stellar Universe** | Personal portfolio and creative engineering |
-| **LUMORA** | A personal life operating system |
-| **Nuvio Finance** | A personal finance experience |
-| **AFTER** | A private archive for memories and moments |
-| **RideLink** | A connected riding and convoy concept |
-| **VISORA** | Optical store management |
-| **SAFaa** | A Muslim lifestyle companion |
+| **Stellar Universe** | Personal brand, portfolio, and creative engineering |
+| **LUMORA** | Personal Life Operating System |
+| **Nuvio Finance** | Personal Finance OS |
+| **AFTER** | Private personal life archive |
+| **RideLink** | Smart riding and convoy ecosystem |
+| **VISORA** | Optical management system |
+| **SAFaa** | Islamic lifestyle companion |
 
-These are independent concepts and ongoing builds; features and status evolve as I develop them.
+<sub>These projects represent my personal product and creative roadmap. Their development status may vary.</sub>
 
-## My toolkit
+---
+
+## Technology Stack
+
+<div align="center"><img src="assets/toolkit.svg" width="100%" alt="Technology and creative toolkit"></div>
+
+**Languages** · TypeScript · JavaScript · HTML · CSS · Python · Java · Lua
+
+**Frontend** · React · Vite · Next.js · Tailwind CSS · Node.js
+
+**Platforms & tools** · Firebase · Supabase · Cloudinary · GitHub · Replit · VS Code
+
+**Creative** · Figma · Photoshop · Illustrator · After Effects · Canva · Blender · CapCut
+
+---
+
+## AI Workflow
+
+<div align="center"><img src="assets/ai-workflow.svg" width="100%" alt="AI assisted workflow"></div>
+
+- **ChatGPT** — product thinking, requirements, prompt writing, and problem-solving.
+- **Google Gemini** — visual research, reference analysis, and creative exploration.
+- **Google Stitch** — UI/UX exploration and interface references.
+- **Replit Agent** — implementation support, iteration, and debugging.
+
+*Explore → Prototype → Refine → Build.*
+
+---
+
+## GitHub Activity
 
 <div align="center">
-  <img src="assets/toolkit.svg" alt="Tools and technologies I explore" width="100%">
+  <img src="assets/activity.svg" width="100%" alt="GitHub activity">
+  <img src="https://github-readme-stats.vercel.app/api?username=LucAetheryn&show_icons=true&hide_border=true&bg_color=131210&title_color=CABFB3&text_color=9B9085&icon_color=CABFB3&include_all_commits=true" height="165" alt="GitHub statistics">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucAetheryn&layout=compact&hide_border=true&bg_color=131210&title_color=CABFB3&text_color=9B9085" height="165" alt="Top languages">
+  <img src="https://streak-stats.demolab.com?user=LucAetheryn&hide_border=true&background=131210&ring=9B9085&fire=CABFB3&currStreakLabel=CABFB3&sideLabels=9B9085&currStreakNum=CABFB3&sideNums=CABFB3&dates=8C837A" width="100%" alt="GitHub contribution streak">
 </div>
 
-**Development:** TypeScript · JavaScript · HTML · CSS · React · Vite · Next.js · Python
+---
 
-**Design:** Figma · Photoshop · Illustrator · Blender · Canva · After Effects
-
-**Building & AI:** GitHub · Replit · Supabase · Firebase · ChatGPT · Gemini · Google Stitch
-
-## How I work
-
-`Observe → Explore → Design → Build → Refine`
-
-I value clarity, thoughtful details, useful outcomes, and honest iteration. I don't believe every idea needs to be complicated—just intentional.
-
-## Find me
+## Contribution Arcade
 
 <div align="center">
+  <img src="assets/arcade.svg" width="100%" alt="Contribution arcade">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake.svg">
+    <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake.svg" width="100%" alt="GitHub contribution snake">
+  </picture>
+</div>
 
-[![GitHub](https://img.shields.io/badge/GitHub-LucAetheryn-20232a?style=for-the-badge&logo=github)](https://github.com/LucAetheryn)
-[![Instagram](https://img.shields.io/badge/Instagram-lucky.praditya-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/lucky.praditya)
-[![TikTok](https://img.shields.io/badge/TikTok-lucky.pradityaaa-111111?style=for-the-badge&logo=tiktok)](https://tiktok.com/@lucky.pradityaaa)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-luckypraditya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/luckypraditya)
+---
 
+## Connect
+
+<div align="center">
+  <a href="https://github.com/LucAetheryn"><img src="assets/social-github.svg" width="23%" alt="GitHub"></a>
+  <a href="https://www.instagram.com/lucky.praditya"><img src="assets/social-instagram.svg" width="23%" alt="Instagram"></a>
+  <a href="https://www.tiktok.com/@lucky.pradityaaa"><img src="assets/social-tiktok.svg" width="23%" alt="TikTok"></a>
+  <a href="https://www.linkedin.com/in/luckypraditya/"><img src="assets/social-linkedin.svg" width="23%" alt="LinkedIn"></a>
 </div>
 
 <div align="center">
-  <img src="assets/footer.svg" alt="Thanks for visiting" width="100%">
+  <img src="assets/footer.svg" width="100%" alt="Thank you for visiting">
+  <sub>Designing ideas · Building experiences · Exploring what's next</sub>
 </div>
