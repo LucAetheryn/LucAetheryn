@@ -67,19 +67,13 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
 ## Technology Stack
 
 <div align="center">
-  <img src="assets/lucky/desktop/stack.svg" width="100%" alt="Technology stack overview">
-  <p><b>TOOLS IN MOTION · SELECTED TECHNOLOGIES</b></p>
+  <img src="assets/lucky/desktop/stack.svg" width="100%" alt="Animated technology constellation">
+  <p><sub>THE TOOLKIT IS ALWAYS EVOLVING · SELECTED TECHNOLOGIES</sub></p>
   <marquee behavior="scroll" direction="left" scrollamount="5">
-    <img src="https://skillicons.dev/icons?i=ts,js,html,css,python,java,lua,react,vite,nextjs,tailwind,nodejs,firebase,supabase,github,replit,figma,ps,ai,ae,blender,pr" alt="Animated technology logo marquee">
+    <img src="https://skillicons.dev/icons?i=ts,js,html,css,python,java,lua,react,vite,nextjs,tailwind,nodejs" alt="Programming and frontend technology logos">
   </marquee>
-  <marquee behavior="scroll" direction="right" scrollamount="3">
-    <img src="https://img.shields.io/badge/TypeScript-131210?style=for-the-badge&logo=typescript&logoColor=CABFB3">
-    <img src="https://img.shields.io/badge/React-131210?style=for-the-badge&logo=react&logoColor=CABFB3">
-    <img src="https://img.shields.io/badge/Firebase-131210?style=for-the-badge&logo=firebase&logoColor=CABFB3">
-    <img src="https://img.shields.io/badge/Supabase-131210?style=for-the-badge&logo=supabase&logoColor=CABFB3">
-    <img src="https://img.shields.io/badge/Figma-131210?style=for-the-badge&logo=figma&logoColor=CABFB3">
-    <img src="https://img.shields.io/badge/Blender-131210?style=for-the-badge&logo=blender&logoColor=CABFB3">
-    <img src="https://img.shields.io/badge/GitHub-131210?style=for-the-badge&logo=github&logoColor=CABFB3">
+  <marquee behavior="scroll" direction="right" scrollamount="4">
+    <img src="https://skillicons.dev/icons?i=firebase,supabase,github,replit,vscode,figma,ps,ai,ae,canva,blender,pr" alt="Platform and creative software logos">
   </marquee>
 </div>
 
@@ -93,15 +87,13 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
 
 ---
 
-## AI Toolbox & Workflow
+## AI Workflow
 
 <div align="center">
-  <img src="assets/lucky/desktop/ai-workflow.svg" width="100%" alt="AI-assisted creative workflow">
-  <p><b>MY AI TOOLBOX · HUMAN-LED CREATIVE PROCESS</b></p>
-  <a href="https://chatgpt.com/"><img src="https://img.shields.io/badge/ChatGPT-131210?style=for-the-badge&logo=openai&logoColor=CABFB3" alt="ChatGPT"></a>
-  <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Gemini-131210?style=for-the-badge&logo=googlegemini&logoColor=CABFB3" alt="Gemini"></a>
-  <a href="https://stitch.withgoogle.com/"><img src="https://img.shields.io/badge/Google_Stitch-131210?style=for-the-badge&logo=google&logoColor=CABFB3" alt="Google Stitch"></a>
-  <a href="https://replit.com/"><img src="https://img.shields.io/badge/Replit_Agent-131210?style=for-the-badge&logo=replit&logoColor=CABFB3" alt="Replit Agent"></a>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/lucky/mobile/ai-workflow.svg">
+    <img src="assets/lucky/desktop/ai-workflow.svg" width="100%" alt="Animated human-led AI workflow">
+  </picture>
 </div>
 
 *Explore → Prototype → Refine → Build.*
@@ -113,11 +105,11 @@ AI supports the process; creative direction, verification, and final decisions r
 ## GitHub Activity
 
 <div align="center">
-  <img src="profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="GitHub profile details">
-  <img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repositories per language">
-  <img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most committed languages">
-  <img src="profile-summary-card-output/tokyonight/3-stats.svg" width="100%" alt="GitHub statistics">
-  <img src="profile-summary-card-output/tokyonight/4-productive-time.svg" width="100%" alt="Productive time">
+  <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="GitHub profile details">
+  <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repositories per language">
+  <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most committed languages">
+  <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/main/profile-summary-card-output/tokyonight/3-stats.svg" width="100%" alt="GitHub statistics">
+  <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/main/profile-summary-card-output/tokyonight/4-productive-time.svg" width="100%" alt="Productive time">
 </div>
 
 ---
@@ -125,32 +117,46 @@ AI supports the process; creative direction, verification, and final decisions r
 ## Contribution Arcade
 
 <div align="center">
-  <img src="assets/lucky/desktop/arcade.svg" width="100%" alt="Contribution Arcade — games generated from GitHub activity">
-  <h3>INSERT COIN · PLAY WITH YOUR CONTRIBUTIONS</h3>
+  <img src="assets/lucky/desktop/arcade.svg" width="100%" alt="Contribution Arcade">
+  <h3>INSERT COIN · YOUR CONTRIBUTIONS IN MOTION</h3>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake.svg">
-    <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake.svg" width="100%" alt="Contribution Snake">
+    <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake.svg" width="100%" alt="Animated GitHub contribution snake">
   </picture>
-  <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution game">
-  <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/breakout-contribution-graph.svg" width="100%" alt="Breakout contribution game">
-  <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contribution landscape">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/pacman-contribution-graph.svg">
+    <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/pacman-contribution-graph.svg" width="100%" alt="Animated Pac-Man contribution game">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/breakout-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/breakout-contribution-graph.svg">
+    <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/breakout-contribution-graph.svg" width="100%" alt="Animated Breakout contribution game">
+  </picture>
+  <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/profile-night-view.svg" width="100%" alt="3D GitHub contribution landscape">
 </div>
 
-<sub>Games and contribution visuals are generated automatically by GitHub Actions. The first run publishes the images to the <code>output</code> branch.</sub>
+<sub>Contribution Snake, Pac-Man, Breakout, and the 3D contribution landscape are generated automatically by GitHub Actions.</sub>
 
 ---
 
 ## Connect
 
 <div align="center">
-  <a href="https://github.com/LucAetheryn"><img src="https://img.shields.io/badge/GitHub-131210?style=for-the-badge&logo=github&logoColor=CABFB3" alt="GitHub"></a>
-  <a href="https://www.instagram.com/lucky.praditya"><img src="https://img.shields.io/badge/Instagram-131210?style=for-the-badge&logo=instagram&logoColor=CABFB3" alt="Instagram"></a>
-  <a href="https://www.tiktok.com/@lucky.pradityaaa"><img src="https://img.shields.io/badge/TikTok-131210?style=for-the-badge&logo=tiktok&logoColor=CABFB3" alt="TikTok"></a>
-  <a href="https://www.linkedin.com/in/luckypraditya/"><img src="https://img.shields.io/badge/LinkedIn-131210?style=for-the-badge&logo=linkedin&logoColor=CABFB3" alt="LinkedIn"></a>
+  <a href="https://github.com/LucAetheryn"><img src="https://img.shields.io/badge/GitHub-201C19?style=for-the-badge&logo=github&logoColor=CABFB3" alt="GitHub"></a>
+  &nbsp;
+  <a href="https://www.instagram.com/lucky.praditya"><img src="https://img.shields.io/badge/Instagram-201C19?style=for-the-badge&logo=instagram&logoColor=CABFB3" alt="Instagram"></a>
+  &nbsp;
+  <a href="https://www.tiktok.com/@lucky.pradityaaa"><img src="https://img.shields.io/badge/TikTok-201C19?style=for-the-badge&logo=tiktok&logoColor=CABFB3" alt="TikTok"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/luckypraditya/"><img src="https://img.shields.io/badge/LinkedIn-201C19?style=for-the-badge&logo=linkedin&logoColor=CABFB3" alt="LinkedIn"></a>
+</div>
+<div align="center">
+  <img src="assets/lucky/desktop/connect.svg" width="100%" alt="Connect across platforms">
 </div>
 
 <div align="center">
-  <img src="assets/lucky/desktop/footer.svg" width="100%" alt="Thank you for visiting">
+  <img src="assets/footer.svg" width="100%" alt="Thank you for visiting">
   <sub>Designing ideas · Building experiences · Exploring what's next</sub>
 </div>
