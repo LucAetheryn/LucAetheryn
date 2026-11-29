@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="My AI Universe">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#171512"/><stop offset="1" stop-color="#29231e"/></linearGradient>
+<linearGradient id="flow"><stop stop-color="#9B9085"/><stop offset=".5" stop-color="#CABFB3"/><stop offset="1" stop-color="#9B9085"/></linearGradient>
+<radialGradient id="core"><stop stop-color="#9B9085" stop-opacity=".25"/><stop offset="1" stop-color="#9B9085" stop-opacity=".02"/></radialGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="vp"><rect width="1200" height="470" rx="24"/></clipPath>
+<style>.k{fill:#201C19;stroke:#51483f}.c{font-family:monospace;font-size:13px;fill:#CABFB3;text-anchor:middle}.h{font-family:Arial,sans-serif;font-size:15px;font-weight:700;fill:#CABFB3;letter-spacing:1px}.n{font-family:Arial,sans-serif;font-size:12px;fill:#CABFB3;text-anchor:middle}.r{fill:#201C19;stroke:#9B9085;stroke-width:1.5}.q{fill:none;stroke:#CABFB3;stroke-opacity:.35}.l{stroke:#51483f}</style>
+
+<path id="ic-openai" d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/>
+<path id="ic-gemini" d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/>
+<g id="ic-grok"><circle cx="12.6" cy="11.4" r="7.2"/><path d="M4.2 20.6 19.8 3.4"/><path d="M8.6 19.6l-3.2 1.4"/></g>
+<g id="ic-pplx"><path d="M12 1v22"/><path d="M4.5 7.5 12 1l7.5 6.5"/><path d="M4.5 7.5v10l7.5-6 7.5 6v-10"/><path d="M4.5 7.5 12 13.5l7.5-6"/><path d="M12 23l-4.5-5.5M12 23l4.5-5.5"/><path d="M4.5 7.5h15"/></g>
+<g id="ic-deepseek"><path d="M23.748 4.482c-.254-.124-.364.113-.512.234-.051.039-.094.09-.137.136-.372.397-.806.657-1.373.626-.829-.046-1.537.214-2.163.848-.133-.782-.575-1.248-1.247-1.548-.352-.156-.708-.311-.955-.65-.172-.241-.219-.51-.305-.774-.055-.16-.11-.323-.293-.35-.2-.031-.278.136-.358.272-.315.555-.437 1.167-.425 1.787.027 1.393.616 2.502 1.785 3.29.133.09.167.18.125.311-.08.275-.175.543-.259.82-.052.178-.132.217-.318.14a5.598 5.598 0 0 1-1.686-1.176c-.832-.806-1.585-1.696-2.523-2.392a11.054 11.054 0 0 0-.669-.46c-.96-.934.126-1.701.378-1.792.263-.095.09-.422-.76-.418-.85.004-1.629.289-2.62.667a3.14 3.14 0 0 1-.455.133 9.396 9.396 0 0 0-2.804-.098c-1.833.206-3.298 1.074-4.374 2.557C.53 9.395.225 11.42.597 13.532c.391 2.221 1.523 4.059 3.265 5.495 1.808 1.49 3.89 2.22 6.268 2.08 1.443-.084 3.05-.278 4.863-1.813.457.227.937.318 1.734.387.613.057 1.203-.03 1.66-.125.717-.15.667-.814.408-.936-2.1-.978-1.64-.58-2.059-.9 1.067-1.262 2.674-2.573 3.302-6.82.049-.337.007-.548 0-.82-.004-.165.034-.23.223-.249a4.006 4.006 0 0 0 1.49-.46c1.346-.736 1.889-1.944 2.017-3.393.019-.221-.004-.451-.237-.567z"/><path fill="#201C19" d="M11.581 18c-2.015-1.585-2.99-2.106-3.394-2.084-.377.021-.31.452-.227.733.087.277.2.468.358.711.108.16.183.4-.108.578-.642.397-1.757-.134-1.81-.16-1.298-.764-2.384-1.775-3.15-3.154-.739-1.328-1.168-2.752-1.238-4.273-.02-.368.09-.498.455-.564a4.46 4.46 0 0 1 1.553-.039c2.168.318 3.99 1.286 5.52 2.83.875.88 1.536 1.929 2.217 2.954.724 1.088 1.503 2.124 2.494 2.976.349.3.627.527.893.69.804.49-.04 1.133-.79 1.1z"/></g>
+</defs>
+
+<rect width="1200" height="470" rx="24" fill="url(#bg)" stroke="#51483f"/>
+<g clip-path="url(#vp)">
+<path d="M0 2H1200" stroke="url(#flow)" stroke-width="3" stroke-dasharray="18 16"><animate attributeName="stroke-dashoffset" from="0" to="-136" dur="4s" repeatCount="indefinite"/></path>
+
+<text x="35" y="40" fill="#9B9085" font-family="monospace" font-size="13" letter-spacing="4">LUC AETHERYN / AI-TOOLBOX</text>
+<text x="1165" y="40" text-anchor="end" fill="#9B9085" font-family="monospace" font-size="12">[ PERSONAL ECOSYSTEM ]</text>
+<path d="M35 58H1165" stroke="#51483f" stroke-width="2"/>
+
+<text x="35" y="92" fill="#9B9085" font-family="monospace" font-size="13">&gt; initializing my-ai-universe</text>
+<text x="35" y="136" fill="#CABFB3" font-family="Arial,sans-serif" font-size="34" font-weight="700">MY AI UNIVERSE</text>
+<text x="35" y="162" fill="#9B9085" font-family="monospace" font-size="12">A smarter workflow, built through curiosity and experimentation.</text>
+
+<!-- orbit -->
+<g transform="translate(235 322) scale(.88)">
+<circle r="170" fill="url(#core)"/>
+<circle r="145" fill="none" stroke="#51483f" stroke-dasharray="3 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="80s" repeatCount="indefinite"/></circle>
+<g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="140s" repeatCount="indefinite"/>
+<ellipse rx="153" ry="66" fill="none" stroke="#9B9085" stroke-opacity=".7" transform="rotate(-28)"/>
+<ellipse rx="125" ry="105" fill="none" stroke="#9B9085" stroke-opacity=".5" transform="rotate(48)"/>
+<ellipse rx="168" ry="112" fill="none" stroke="#CABFB3" stroke-opacity=".3" transform="rotate(-65)"/></g>
+
+<circle r="65" fill="#171512" stroke="url(#flow)" stroke-width="2" filter="url(#glow)"><animate attributeName="stroke-width" values="2;4;2" dur="3s" repeatCount="indefinite"/></circle>
+<circle r="55" class="q"/>
+<text y="12" text-anchor="middle" fill="#CABFB3" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="700">高弓</text>
+<text y="34" text-anchor="middle" fill="#9B9085" font-family="monospace" font-size="8" letter-spacing="2">AI CORE</text>
+
+<g transform="translate(-120 -82)"><circle r="22" class="r"/><use href="#ic-openai" x="-12" y="-12" fill="#CABFB3"/></g>
+<g transform="translate(20 -143)"><circle r="22" class="r"/><use href="#ic-gemini" x="-12" y="-12" fill="#B4A99E"/></g>
+<g transform="translate(133 -65)"><circle r="22" class="r"/><use href="#ic-grok" x="-12" y="-12" fill="none" stroke="#CABFB3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(126 90)"><circle r="22" class="r"/><use href="#ic-pplx" x="-12" y="-12" fill="none" stroke="#B4A99E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(-35 145)"><circle r="22" class="r"/><use href="#ic-deepseek" x="-12" y="-12" fill="#A89D92"/></g>
+<g transform="translate(-148 65)"><circle r="22" class="r"/><use href="#ic-openai" x="-12" y="-12" fill="#CABFB3"/></g>
+<circle cx="-165" cy="-25" r="3" fill="#9B9085" filter="url(#glow)"/>
+<circle cx="165" cy="30" r="3" fill="#CABFB3" filter="url(#glow)"/>
+</g>
+
+<!-- 01 assistants -->
+<circle cx="468" cy="92" r="14" class="r"/><circle cx="468" cy="92" r="10" class="q"/><text x="468" y="96" class="n">01</text>
+<text x="494" y="97" class="h">ASSISTANTS</text>
+<path d="M455 114H1165" class="l"/>
+<rect x="455" y="128" width="132" height="34" rx="8" class="k"/><text x="521" y="150" class="c">ChatGPT</text>
+<rect x="598" y="128" width="132" height="34" rx="8" class="k"/><text x="664" y="150" class="c">Gemini</text>
+<rect x="741" y="128" width="132" height="34" rx="8" class="k"/><text x="807" y="150" class="c">Grok</text>
+<rect x="884" y="128" width="132" height="34" rx="8" class="k"/><text x="950" y="150" class="c">Perplexity</text>
+<rect x="1027" y="128" width="138" height="34" rx="8" class="k"/><text x="1096" y="150" class="c">DeepSeek</text>
+
+<!-- 02 coding -->
+<circle cx="468" cy="200" r="14" class="r"/><circle cx="468" cy="200" r="10" class="q"/><text x="468" y="204" class="n">02</text>
+<text x="494" y="205" class="h">CODING AGENTS &amp; DEV TOOLS</text>
+<path d="M455 222H1165" class="l"/>
+<rect x="455" y="236" width="164" height="38" rx="8" class="k"/><text x="537" y="260" class="c">OpenCode</text>
+<rect x="630" y="236" width="164" height="38" rx="8" class="k"/><text x="712" y="260" class="c">Pi</text>
+<rect x="805" y="236" width="164" height="38" rx="8" class="k"/><text x="887" y="260" class="c">Codex</text>
+<rect x="980" y="236" width="185" height="38" rx="8" class="k"/><text x="1072" y="260" class="c">Gemini CLI</text>
+<rect x="455" y="286" width="164" height="38" rx="8" class="k"/><text x="537" y="310" class="c">GitHub Copilot</text>
+<rect x="630" y="286" width="164" height="38" rx="8" class="k"/><text x="712" y="310" class="c">Cursor</text>
+<rect x="805" y="286" width="164" height="38" rx="8" class="k"/><text x="887" y="310" class="c">Ollama</text>
+<rect x="980" y="286" width="185" height="38" rx="8" class="k"/><text x="1072" y="310" class="c">Hugging Face</text>
+
+<!-- footer -->
+<path d="M455 356H1165" class="l"/>
+<text x="455" y="388" fill="#9B9085" font-family="monospace" font-size="12">// human curiosity × artificial intelligence</text>
+<text x="455" y="414" fill="#CABFB3" font-family="monospace" font-size="12">&gt; tools ready</text>
+<circle cx="1160" cy="410" r="4" fill="#CABFB3" filter="url(#glow)"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="1160" y="446" text-anchor="end" fill="#9B9085" font-family="monospace" font-size="11">HUMAN-LED</text>
+</g>
+</svg>
