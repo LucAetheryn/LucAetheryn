@@ -13,6 +13,8 @@ Hello, I'm **Lucky Praditya** — a Visual & AI Engineer Enthusiast interested i
 
 I enjoy translating ideas into visual identities, interfaces, and digital products. My process moves between creative direction, UI/UX exploration, frontend development, and AI-assisted experimentation.
 
+I'm also the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**, the organization where my other product and technology projects are developed.
+
 - Exploring visual design and digital brand experiences.
 - Building interfaces and independent digital products.
 - Experimenting with AI-assisted workflows and rapid prototyping.
@@ -24,19 +26,29 @@ I enjoy translating ideas into visual identities, interfaces, and digital produc
 
 ## Selected Projects
 
-<div align="center"><img src="assets/projects.svg" width="100%" alt="Projects and experiments"><img src="assets/project-cards.svg" width="100%" alt="Seven personal projects"></div>
+<div align="center"><img src="assets/projects.svg" width="100%" alt="Personal and organization projects"><img src="assets/project-cards.svg" width="100%" alt="One personal project and seven Stellar Universe organization projects"></div>
+
+### Personal Project
 
 | Project | Focus |
 |---|---|
-| **Stellar Universe** | Personal brand, portfolio, and creative engineering |
-| **LUMORA** | Personal Life Operating System |
-| **Nuvio Finance** | Personal Finance OS |
-| **AFTER** | Private personal life archive |
-| **RideLink** | Smart riding and convoy ecosystem |
-| **VISORA** | Optical management system |
-| **SAFaa** | Islamic lifestyle companion |
+| [Lucky Praditya](https://github.com/LucAetheryn/lucky-praditya) | Personal portfolio, identity, and digital presence |
 
-<sub>These projects represent my personal product and creative roadmap. Their development status may vary.</sub>
+### Stellar Universe Organization
+
+The following projects belong to [Stellar Universe](https://github.com/StellarUniverse), where I serve as Founder.
+
+| Project | Focus |
+|---|---|
+| Stellar Universe | Creative technology ecosystem and portfolio |
+| LUMORA | Personal Life Operating System |
+| [Nuvio Finance](https://github.com/StellarUniverse/nuvio-finance) | Personal Finance OS |
+| [AFTER](https://github.com/StellarUniverse/after) | Private personal life archive |
+| RideLink | Smart riding and convoy ecosystem |
+| VISORA | Optical management system |
+| [SAFaa](https://github.com/StellarUniverse/safaa) | Islamic lifestyle companion |
+
+<sub>Project development status may vary. Organization projects are presented separately from my personal project.</sub>
 
 ---
 
