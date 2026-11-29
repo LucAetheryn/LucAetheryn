@@ -7,7 +7,12 @@
 
 ## About
 
-<div align="center"><img src="assets/about.svg" width="100%" alt="About me"></div>
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/mobile/about.svg">
+    <img src="assets/desktop/about.svg" width="100%" alt="About Lucky Praditya">
+  </picture>
+</div>
 
 Hello, I'm **Lucky Praditya** — a Visual & AI Engineer Enthusiast interested in the intersection of visual design, technology, and AI.
 
@@ -20,13 +25,24 @@ I'm also the **Founder of [Stellar Universe](https://github.com/StellarUniverse)
 - Experimenting with AI-assisted workflows and rapid prototyping.
 - Learning by making, testing, and refining.
 
-<div align="center"><img src="assets/journey.svg" width="100%" alt="Discover, design, build, evolve"></div>
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/mobile/journey.svg">
+    <img src="assets/desktop/journey.svg" width="100%" alt="Discover, design, build, evolve">
+  </picture>
+</div>
 
 ---
 
 ## Selected Projects
 
-<div align="center"><img src="assets/projects.svg" width="100%" alt="Personal and organization projects"><img src="assets/project-cards.svg" width="100%" alt="One personal project and seven Stellar Universe organization projects"></div>
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/mobile/projects.svg">
+    <img src="assets/desktop/projects.svg" width="100%" alt="Personal and organization projects">
+  </picture>
+  <img src="assets/project-cards.svg" width="100%" alt="One personal project and seven Stellar Universe organization projects">
+</div>
 
 ### Personal Project
 
@@ -54,7 +70,20 @@ The following projects belong to [Stellar Universe](https://github.com/StellarUn
 
 ## Technology Stack
 
-<div align="center"><img src="assets/toolkit.svg" width="100%" alt="Technology and creative toolkit"><img src="assets/tech-stack-matrix.svg" width="100%" alt="Technology stack matrix"></div>
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/mobile/toolkit.svg">
+    <img src="assets/desktop/toolkit.svg" width="100%" alt="Technology and creative toolkit">
+  </picture>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/mobile/matrix.svg">
+    <img src="assets/desktop/matrix.svg" width="100%" alt="Technology stack matrix">
+  </picture>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/mobile/marquee.svg">
+    <img src="assets/desktop/marquee.svg" width="100%" alt="Animated technology and creative tools marquee">
+  </picture>
+</div>
 
 **Languages** · TypeScript · JavaScript · HTML · CSS · Python · Java · Lua
 
@@ -68,7 +97,16 @@ The following projects belong to [Stellar Universe](https://github.com/StellarUn
 
 ## AI Workflow
 
-<div align="center"><img src="assets/ai-workflow.svg" width="100%" alt="AI assisted workflow"></div>
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/mobile/ai.svg">
+    <img src="assets/desktop/ai.svg" width="100%" alt="AI assisted workflow">
+  </picture>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/mobile/ai-orbit.svg">
+    <img src="assets/desktop/ai-orbit.svg" width="100%" alt="AI tools orbit around human direction">
+  </picture>
+</div>
 
 - **ChatGPT** — product thinking, requirements, prompt writing, and problem-solving.
 - **Google Gemini** — visual research, reference analysis, and creative exploration.
@@ -82,7 +120,10 @@ The following projects belong to [Stellar Universe](https://github.com/StellarUn
 ## GitHub Activity
 
 <div align="center">
-  <img src="assets/activity.svg" width="100%" alt="GitHub activity">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/mobile/activity.svg">
+    <img src="assets/desktop/activity.svg" width="100%" alt="GitHub activity">
+  </picture>
   <img src="https://github-readme-stats.vercel.app/api?username=LucAetheryn&show_icons=true&hide_border=true&bg_color=131210&title_color=CABFB3&text_color=9B9085&icon_color=CABFB3&include_all_commits=true" height="165" alt="GitHub statistics">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucAetheryn&layout=compact&hide_border=true&bg_color=131210&title_color=CABFB3&text_color=9B9085" height="165" alt="Top languages">
   <img src="https://streak-stats.demolab.com?user=LucAetheryn&hide_border=true&background=131210&ring=9B9085&fire=CABFB3&currStreakLabel=CABFB3&sideLabels=9B9085&currStreakNum=CABFB3&sideNums=CABFB3&dates=8C837A" width="100%" alt="GitHub contribution streak">
@@ -93,7 +134,10 @@ The following projects belong to [Stellar Universe](https://github.com/StellarUn
 ## Contribution Arcade
 
 <div align="center">
-  <img src="assets/arcade.svg" width="100%" alt="Contribution arcade">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/mobile/arcade.svg">
+    <img src="assets/desktop/arcade.svg" width="100%" alt="Contribution arcade">
+  </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucAetheryn/LuckyPraditya/output/github-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LucAetheryn/LuckyPraditya/output/github-snake.svg">
@@ -106,6 +150,10 @@ The following projects belong to [Stellar Universe](https://github.com/StellarUn
 ## Connect
 
 <div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/mobile/connect.svg">
+    <img src="assets/desktop/connect.svg" width="100%" alt="Connect with Lucky Praditya">
+  </picture>
   <a href="https://github.com/LucAetheryn"><img src="assets/social-github.svg" width="48%" alt="GitHub"></a>
   <a href="https://www.instagram.com/lucky.praditya"><img src="assets/social-instagram.svg" width="48%" alt="Instagram"></a>
   <a href="https://www.tiktok.com/@lucky.pradityaaa"><img src="assets/social-tiktok.svg" width="48%" alt="TikTok"></a>
@@ -113,6 +161,9 @@ The following projects belong to [Stellar Universe](https://github.com/StellarUn
 </div>
 
 <div align="center">
-  <img src="assets/footer.svg" width="100%" alt="Thank you for visiting">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/mobile/footer.svg">
+    <img src="assets/desktop/footer.svg" width="100%" alt="Thank you for visiting">
+  </picture>
   <sub>Designing ideas · Building experiences · Exploring what's next</sub>
 </div>
