@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Stellar Universe Contribution Arcade">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#131210"/>
+      <stop offset=".55" stop-color="#131210"/>
+      <stop offset="1" stop-color="#131210"/>
+    </linearGradient>
+    <linearGradient id="energy" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#A89D92"/>
+      <stop offset=".5" stop-color="#6D655D"/>
+      <stop offset="1" stop-color="#91877C"/>
+    </linearGradient>
+    <radialGradient id="nebula">
+      <stop stop-color="#6D655D" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#6D655D" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="stars" width="90" height="80" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="16" r="1.2" fill="#CABFB3" opacity=".7"/>
+      <circle cx="65" cy="50" r=".9" fill="#A89D92" opacity=".8"/>
+      <circle cx="82" cy="12" r="1" fill="#91877C" opacity=".7"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#stars)" opacity=".55"/>
+  <ellipse cx="920" cy="140" rx="340" ry="210" fill="url(#nebula)"/>
+
+  <g font-family="Arial, sans-serif">
+    <text x="65" y="68" fill="#A89D92" font-size="13" font-weight="700" letter-spacing="4">STELLAR UNIVERSE / LIVE ACTIVITY</text>
+    <text x="65" y="122" fill="#CABFB3" font-size="36" font-weight="700">CONTRIBUTION ARCADE</text>
+    <text x="65" y="157" fill="#AEA398" font-size="16">Every commit is a move. Every project is another level.</text>
+    <text x="65" y="222" fill="#93897E" font-size="11" letter-spacing="2">BUILD · EXPERIMENT · REPEAT</text>
+  </g>
+
+  <!-- Arcade cabinet -->
+  <g transform="translate(830 38)">
+    <rect x="0" y="0" width="235" height="220" rx="18" fill="#131210" stroke="#6D655D" stroke-opacity=".65" stroke-width="2"/>
+    <rect x="13" y="13" width="209" height="130" rx="10" fill="#131210" stroke="#A89D92" stroke-opacity=".5"/>
+    <rect x="23" y="23" width="189" height="110" rx="6" fill="#131210"/>
+
+    <g opacity=".9">
+      <rect x="39" y="39" width="13" height="13" rx="3" fill="#3B3732"/>
+      <rect x="58" y="39" width="13" height="13" rx="3" fill="#A89D92"/>
+      <rect x="77" y="39" width="13" height="13" rx="3" fill="#46413C"/>
+      <rect x="96" y="39" width="13" height="13" rx="3" fill="#6D655D"/>
+      <rect x="115" y="39" width="13" height="13" rx="3" fill="#91877C"/>
+      <rect x="134" y="39" width="13" height="13" rx="3" fill="#3B3732"/>
+      <rect x="153" y="39" width="13" height="13" rx="3" fill="#A89D92"/>
+      <rect x="172" y="39" width="13" height="13" rx="3" fill="#46413C"/>
+
+      <rect x="39" y="58" width="13" height="13" rx="3" fill="#6D655D"/>
+      <rect x="58" y="58" width="13" height="13" rx="3" fill="#3B3732"/>
+      <rect x="77" y="58" width="13" height="13" rx="3" fill="#A89D92"/>
+      <rect x="96" y="58" width="13" height="13" rx="3" fill="#46413C"/>
+      <rect x="115" y="58" width="13" height="13" rx="3" fill="#6D655D"/>
+      <rect x="134" y="58" width="13" height="13" rx="3" fill="#91877C"/>
+      <rect x="153" y="58" width="13" height="13" rx="3" fill="#3B3732"/>
+      <rect x="172" y="58" width="13" height="13" rx="3" fill="#A89D92"/>
+
+      <rect x="39" y="77" width="13" height="13" rx="3" fill="#A89D92"/>
+      <rect x="58" y="77" width="13" height="13" rx="3" fill="#46413C"/>
+      <rect x="77" y="77" width="13" height="13" rx="3" fill="#6D655D"/>
+      <rect x="96" y="77" width="13" height="13" rx="3" fill="#3B3732"/>
+      <rect x="115" y="77" width="13" height="13" rx="3" fill="#A89D92"/>
+      <rect x="134" y="77" width="13" height="13" rx="3" fill="#46413C"/>
+      <rect x="153" y="77" width="13" height="13" rx="3" fill="#91877C"/>
+      <rect x="172" y="77" width="13" height="13" rx="3" fill="#6D655D"/>
+
+      <rect x="39" y="96" width="13" height="13" rx="3" fill="#3B3732"/>
+      <rect x="58" y="96" width="13" height="13" rx="3" fill="#6D655D"/>
+      <rect x="77" y="96" width="13" height="13" rx="3" fill="#A89D92"/>
+      <rect x="96" y="96" width="13" height="13" rx="3" fill="#91877C"/>
+      <rect x="115" y="96" width="13" height="13" rx="3" fill="#3B3732"/>
+      <rect x="134" y="96" width="13" height="13" rx="3" fill="#6D655D"/>
+      <rect x="153" y="96" width="13" height="13" rx="3" fill="#A89D92"/>
+      <rect x="172" y="96" width="13" height="13" rx="3" fill="#3B3732"/>
+    </g>
+
+    <path d="M42 171 H88" stroke="#A89D92" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="65" cy="171" r="13" fill="#201D1B" stroke="#A89D92" stroke-width="2"/>
+    <circle cx="65" cy="171" r="4" fill="#A89D92"/>
+    <circle cx="157" cy="171" r="10" fill="#91877C" opacity=".9"/>
+    <circle cx="184" cy="171" r="10" fill="#6D655D" opacity=".9"/>
+    <text x="117" y="207" text-anchor="middle" fill="#AEA398" font-size="10" letter-spacing="2">PLAYER 01</text>
+  </g>
+
+  <g transform="translate(1090 75)" filter="url(#glow)">
+    <path d="M0 -20 L6 -6 L20 0 L6 6 L0 20 L-6 6 L-20 0 L-6 -6 Z" fill="url(#energy)"/>
+  </g>
+
+  <path d="M22 297 H1178" stroke="url(#energy)" stroke-width="3"/>
+</svg>

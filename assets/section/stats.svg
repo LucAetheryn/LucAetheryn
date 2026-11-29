@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140" role="img" aria-label="GitHub Signals Desktop">
+<defs>
+  <linearGradient id="sd-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#131210"/><stop offset=".55" stop-color="#131210"/><stop offset="1" stop-color="#131210"/>
+  </linearGradient>
+  <linearGradient id="sd-grad">
+    <stop stop-color="#A89D92"/><stop offset=".5" stop-color="#6D655D"/><stop offset="1" stop-color="#91877C"/>
+  </linearGradient>
+  <pattern id="sd-stars" width="100" height="80" patternUnits="userSpaceOnUse">
+    <circle cx="13" cy="18" r="1.2" fill="#CABFB3" opacity=".7"/>
+    <circle cx="72" cy="54" r="1" fill="#A89D92" opacity=".7"/>
+    <circle cx="90" cy="12" r="1" fill="#91877C" opacity=".7"/>
+  </pattern>
+</defs>
+<rect width="1000" height="140" rx="18" fill="url(#sd-bg)"/>
+<rect width="1000" height="140" rx="18" fill="url(#sd-stars)"/>
+<text x="30" y="42" fill="#A89D92" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">05 / STELLAR UNIVERSE</text>
+<text x="30" y="88" fill="#CABFB3" font-family="Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="1">GITHUB SIGNALS</text>
+<text x="970" y="76" text-anchor="end" fill="#A69B90" font-family="Arial,sans-serif" font-size="15">A live snapshot of code, consistency and contribution.</text>
+<path d="M0 137 H1000" stroke="url(#sd-grad)" stroke-width="3"/>
+</svg>
