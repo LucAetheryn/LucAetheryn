@@ -43,6 +43,8 @@ jobs:
           test -d profile-3d-contrib
           find profile-3d-contrib -maxdepth 1 -type f -name "*.svg" -exec cp {} dist/ \;
           test -n "$(find profile-3d-contrib -maxdepth 1 -type f -name "*.svg" -print -quit)"
+      - name: Fix dist permissions
+        run: sudo chown -R "$(id -u):$(id -g)" dist
       - name: Recolor arcade SVGs
         shell: bash
         run: |
