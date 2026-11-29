@@ -187,6 +187,15 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
 </div>
 
 <div align="center">
+  <a href="https://github.com/LucAetheryn/LucAetheryn/issues/new?title=Guestbook%20message&labels=guestbook&body=**Name%3A**%20%0A%0A**Message%3A**%20">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/guestbook/mobile.svg">
+      <img src="assets/guestbook/desktop.svg" width="100%" alt="Sign the guestbook">
+    </picture>
+  </a>
+</div>
+
+<div align="center">
   <img src="assets/social/connect-header.svg" width="100%" alt="Connect across platforms">
 </div>
 
