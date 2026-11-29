@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250" role="img" aria-label="Animated technology stack mobile">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#171512"/><stop offset="1" stop-color="#29231e"/></linearGradient>
+<linearGradient id="flow"><stop stop-color="#9B9085"/><stop offset=".5" stop-color="#CABFB3"/><stop offset="1" stop-color="#9B9085"/></linearGradient>
+<linearGradient id="g-python" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9B9085"/><stop offset="50%" stop-color="#9B9085"/><stop offset="50%" stop-color="#C1B6AA"/><stop offset="100%" stop-color="#C1B6AA"/></linearGradient>
+<linearGradient id="g-vite" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#B4A99E"/><stop offset="100%" stop-color="#857B72"/></linearGradient>
+<linearGradient id="g-canva" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#ABA095"/><stop offset="100%" stop-color="#8A8076"/></linearGradient>
+<linearGradient id="fm"><stop offset="0" stop-color="#000"/><stop offset=".08" stop-color="#fff"/><stop offset=".92" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<mask id="fade"><rect width="640" height="250" fill="url(#fm)"/></mask>
+<clipPath id="vp"><rect width="640" height="250" rx="24"/></clipPath>
+
+<!-- SALIN SEMUA IKON DARI VERSI DESKTOP: dari <g id="l-ts"> sampai <g id="l-docker"> -->
+
+<g id="row1">
+<use href="#l-ts" transform="translate(30 62) scale(1.5)"/><use href="#l-js" transform="translate(118 62) scale(1.5)"/><use href="#l-py" transform="translate(206 62) scale(1.5)"/><use href="#l-java" transform="translate(294 62) scale(1.5)"/><use href="#l-react" transform="translate(382 62) scale(1.5)"/><use href="#l-vite" transform="translate(470 62) scale(1.5)"/><use href="#l-next" transform="translate(558 62) scale(1.5)"/><use href="#l-tw" transform="translate(646 62) scale(1.5)"/><use href="#l-node" transform="translate(734 62) scale(1.5)"/><use href="#l-html" transform="translate(822 62) scale(1.5)"/><use href="#l-css" transform="translate(910 62) scale(1.5)"/>
+</g>
+<g id="row2">
+<use href="#l-git" transform="translate(30 126) scale(1.5)"/><use href="#l-github" transform="translate(118 126) scale(1.5)"/><use href="#l-vscode" transform="translate(206 126) scale(1.5)"/><use href="#l-firebase" transform="translate(294 126) scale(1.5)"/><use href="#l-supabase" transform="translate(382 126) scale(1.5)"/><use href="#l-ps" transform="translate(470 126) scale(1.5)"/><use href="#l-ai" transform="translate(558 126) scale(1.5)"/><use href="#l-ae" transform="translate(646 126) scale(1.5)"/><use href="#l-blender" transform="translate(734 126) scale(1.5)"/><use href="#l-canva" transform="translate(822 126) scale(1.5)"/><use href="#l-docker" transform="translate(910 126) scale(1.5)"/>
+</g>
+</defs>
+
+<rect width="640" height="250" rx="24" fill="url(#bg)" stroke="#51483f"/>
+<g clip-path="url(#vp)">
+<path d="M0 2H640" stroke="url(#flow)" stroke-width="3" stroke-dasharray="18 16"><animate attributeName="stroke-dashoffset" from="0" to="-136" dur="4s" repeatCount="indefinite"/></path>
+<text x="28" y="34" fill="#9B9085" font-family="monospace" font-size="11" letter-spacing="3">LUCKY PRADITYA / TOOLKIT</text>
+
+<g mask="url(#fade)">
+<g><animateTransform attributeName="transform" type="translate" from="0 0" to="-968 0" dur="26s" repeatCount="indefinite"/><use href="#row1"/><use href="#row1" x="968"/></g>
+<g><animateTransform attributeName="transform" type="translate" from="-968 0" to="0 0" dur="30s" repeatCount="indefinite"/><use href="#row2"/><use href="#row2" x="968"/></g>
+</g>
+
+<text x="28" y="222" fill="#9B9085" font-family="monospace" font-size="10" letter-spacing="2">DESIGN · ENGINEERING · AI</text>
+<text x="612" y="222" fill="#9B9085" font-family="monospace" font-size="10" text-anchor="end">HUMAN-LED</text>
+</g>
+</svg>
