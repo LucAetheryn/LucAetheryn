@@ -59,13 +59,13 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
 I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These seven projects belong to the organization, not my personal-project category. Each card links to its available official destination; projects without a verified individual repository link to the organization profile.
 
 <div align="center">
-  <a href="https://github.com/StellarUniverse"><img src="assets/project-stellar-universe.svg" width="100%" alt="Open Stellar Universe"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/project-lumora.svg" width="100%" alt="Open LUMORA project at Stellar Universe"></a>
-  <a href="https://github.com/StellarUniverse/nuvio-finance"><img src="assets/project-nuvio-finance.svg" width="100%" alt="Open Nuvio Finance"></a>
-  <a href="https://github.com/StellarUniverse/after"><img src="assets/project-after.svg" width="100%" alt="Open AFTER"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/project-ridelink.svg" width="100%" alt="Open RideLink project at Stellar Universe"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/project-visora.svg" width="100%" alt="Open VISORA project at Stellar Universe"></a>
-  <a href="https://github.com/StellarUniverse/safaa"><img src="assets/project-safaa.svg" width="100%" alt="Open SAFaa"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/project-stellar-universe.svg" width="48%" alt="Open Stellar Universe"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/project-lumora.svg" width="48%" alt="Open LUMORA project at Stellar Universe"></a>
+  <a href="https://github.com/StellarUniverse/nuvio-finance"><img src="assets/project-nuvio-finance.svg" width="48%" alt="Open Nuvio Finance"></a>
+  <a href="https://github.com/StellarUniverse/after"><img src="assets/project-after.svg" width="48%" alt="Open AFTER"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/project-ridelink.svg" width="48%" alt="Open RideLink project at Stellar Universe"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/project-visora.svg" width="48%" alt="Open VISORA project at Stellar Universe"></a>
+  <a href="https://github.com/StellarUniverse/safaa"><img src="assets/project-safaa.svg" width="48%" alt="Open SAFaa"></a>
 </div>
 
 <sub>Individual destination links are used only where the repository URL is established in this profile. The remaining cards lead to the official Stellar Universe organization rather than an unverified URL.</sub>
