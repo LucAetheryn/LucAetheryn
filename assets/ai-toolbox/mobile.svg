@@ -18,7 +18,7 @@
 <g clip-path="url(#vp)">
 <path d="M0 2H640" stroke="url(#flow)" stroke-width="3" stroke-dasharray="18 16"><animate attributeName="stroke-dashoffset" from="0" to="-136" dur="4s" repeatCount="indefinite"/></path>
 
-<text x="34" y="42" fill="#9B9085" font-family="monospace" font-size="12" letter-spacing="3">LUC AETHERYN / AI-TOOLBOX</text>
+<text x="34" y="42" fill="#9B9085" font-family="monospace" font-size="12" letter-spacing="3">LUCKY PRADITYA / AI-TOOLBOX</text>
 <path d="M34 60H606" stroke="#51483f" stroke-width="2"/>
 <text x="34" y="92" fill="#9B9085" font-family="monospace" font-size="12">&gt; initializing my-ai-universe</text>
 <text x="34" y="132" fill="#CABFB3" font-family="Arial,sans-serif" font-size="30" font-weight="700">MY AI UNIVERSE</text>
