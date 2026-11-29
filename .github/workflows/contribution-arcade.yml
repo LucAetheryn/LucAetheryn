@@ -43,6 +43,50 @@ jobs:
           test -d profile-3d-contrib
           find profile-3d-contrib -maxdepth 1 -type f -name "*.svg" -exec cp {} dist/ \;
           test -n "$(find profile-3d-contrib -maxdepth 1 -type f -name "*.svg" -print -quit)"
+      - name: Recolor arcade SVGs
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import re, glob
+
+          STOPS = ["#131210", "#201C19", "#46413C", "#746B63", "#9B9085", "#CABFB3", "#E4DAD0"]
+
+          def to_rgb(h):
+              h = h.lstrip("#")
+              return tuple(int(h[i:i+2], 16) for i in (0, 2, 4))
+
+          PAL = [to_rgb(s) for s in STOPS]
+
+          def recolor(rgb):
+              r, g, b = rgb
+              lum = (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255
+              pos = lum * (len(PAL) - 1)
+              i = min(int(pos), len(PAL) - 2)
+              t = pos - i
+              a, c = PAL[i], PAL[i + 1]
+              return "#%02X%02X%02X" % tuple(round(a[k] + (c[k] - a[k]) * t) for k in range(3))
+
+          pattern = re.compile(
+              r'(?<!url\()(?<!href=")(?<!href=\')'
+              r'#([0-9a-fA-F]{8}|[0-9a-fA-F]{6}|[0-9a-fA-F]{3})(?![0-9a-zA-Z_-])(?!\s*\{)'
+          )
+
+          def repl(m):
+              h = m.group(1)
+              alpha = ""
+              if len(h) == 3:
+                  h = "".join(ch * 2 for ch in h)
+              elif len(h) == 8:
+                  alpha, h = h[6:], h[:6]
+              return recolor(to_rgb(h)) + alpha
+
+          for path in glob.glob("dist/*.svg"):
+              with open(path, encoding="utf-8") as f:
+                  data = f.read()
+              with open(path, "w", encoding="utf-8") as f:
+                  f.write(pattern.sub(repl, data))
+              print("recolored", path)
+          PY
       - name: Publish arcade assets
         uses: crazy-max/ghaction-github-pages@v4
         with:
