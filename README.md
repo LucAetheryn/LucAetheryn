@@ -85,7 +85,7 @@ I enjoy translating ideas into visual identities, interfaces, and digital produc
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucAetheryn/LuckyPraditya/output/github-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LucAetheryn/LuckyPraditya/output/github-snake.svg">
-    <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake.svg" width="100%" alt="GitHub contribution snake">
+    <img src="https://raw.githubusercontent.com/LucAetheryn/LuckyPraditya/output/github-snake.svg" width="100%" alt="GitHub contribution snake">
   </picture>
 </div>
 
@@ -94,10 +94,10 @@ I enjoy translating ideas into visual identities, interfaces, and digital produc
 ## Connect
 
 <div align="center">
-  <a href="https://github.com/LucAetheryn"><img src="assets/social-github.svg" width="23%" alt="GitHub"></a>
-  <a href="https://www.instagram.com/lucky.praditya"><img src="assets/social-instagram.svg" width="23%" alt="Instagram"></a>
-  <a href="https://www.tiktok.com/@lucky.pradityaaa"><img src="assets/social-tiktok.svg" width="23%" alt="TikTok"></a>
-  <a href="https://www.linkedin.com/in/luckypraditya/"><img src="assets/social-linkedin.svg" width="23%" alt="LinkedIn"></a>
+  <a href="https://github.com/LucAetheryn"><img src="assets/social-github.svg" width="48%" alt="GitHub"></a>
+  <a href="https://www.instagram.com/lucky.praditya"><img src="assets/social-instagram.svg" width="48%" alt="Instagram"></a>
+  <a href="https://www.tiktok.com/@lucky.pradityaaa"><img src="assets/social-tiktok.svg" width="48%" alt="TikTok"></a>
+  <a href="https://www.linkedin.com/in/luckypraditya/"><img src="assets/social-linkedin.svg" width="48%" alt="LinkedIn"></a>
 </div>
 
 <div align="center">
