@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/Banner_Lucky_Praditya.svg">
-    <img src="assets/Banner_Lucky_Praditya.svg" alt="Lucky Praditya — Visual & AI Engineer Enthusiast" width="100%">
+    <source media="(max-width: 600px)" srcset="assets/brand/Banner_Lucky_Praditya.svg">
+    <img src="assets/brand/Banner_Lucky_Praditya.svg" alt="Lucky Praditya — Visual & AI Engineer Enthusiast" width="100%">
   </picture>
   <sub>VISUAL THINKING &nbsp; / &nbsp; DIGITAL MAKING &nbsp; / &nbsp; CONTINUOUS LEARNING</sub>
 </div>
@@ -12,8 +12,8 @@
 
 <div align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/lucky/mobile/about.svg">
-    <img src="assets/lucky/desktop/about.svg" width="100%" alt="About Lucky Praditya">
+    <source media="(max-width: 600px)" srcset="assets/profile/about/mobile.svg">
+    <img src="assets/profile/about/desktop.svg" width="100%" alt="About Lucky Praditya">
   </picture>
 </div>
 
@@ -34,10 +34,10 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
 
 <div align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/lucky/mobile/journey.svg">
-    <img src="assets/lucky/desktop/journey.svg" width="100%" alt="Five stages of creative growth">
+    <source media="(max-width: 600px)" srcset="assets/profile/journey/mobile.svg">
+    <img src="assets/profile/journey/desktop.svg" width="100%" alt="Five stages of creative growth">
   </picture>
-  <img src="assets/lucky/timeline.svg" width="100%" alt="Learning and creative practice timeline">
+  <img src="assets/profile/journey/timeline.svg" width="100%" alt="Learning and creative practice timeline">
 </div>
 
 ---
@@ -45,7 +45,7 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
 ## Selected Projects
 
 <div align="center">
-  <a href="https://github.com/LucAetheryn/Lucky-praditya"><img src="assets/project-personal.svg" width="100%" alt="Lucky Praditya personal project"></a>
+  <a href="https://github.com/LucAetheryn/Lucky-praditya"><img src="assets/projects/personal.svg" width="100%" alt="Lucky Praditya personal project"></a>
 </div>
 
 ### Stellar Universe — Organization Projects
@@ -53,13 +53,13 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
 I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These projects belong to the organization, separate from my personal project.
 
 <div align="center">
-  <a href="https://github.com/StellarUniverse"><img src="assets/project-stellar-universe.svg" width="48%" alt="Stellar Universe"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/project-lumora.svg" width="48%" alt="LUMORA"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/project-nuvio-finance.svg" width="48%" alt="Nuvio Finance"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/project-after.svg" width="48%" alt="AFTER"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/project-ridelink.svg" width="48%" alt="RideLink"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/project-visora.svg" width="48%" alt="VISORA"></a>
-  <a href="https://github.com/StellarUniverse"><img src="assets/project-safaa.svg" width="48%" alt="SAFaa"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/projects/stellar-universe.svg" width="48%" alt="Stellar Universe"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/projects/lumora.svg" width="48%" alt="LUMORA"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/projects/nuvio-finance.svg" width="48%" alt="Nuvio Finance"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/projects/after.svg" width="48%" alt="AFTER"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/projects/ridelink.svg" width="48%" alt="RideLink"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/projects/visora.svg" width="48%" alt="VISORA"></a>
+  <a href="https://github.com/StellarUniverse"><img src="assets/projects/safaa.svg" width="48%" alt="SAFaa"></a>
 </div>
 
 ---
@@ -67,7 +67,7 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
 ## Technology Stack
 
 <div align="center">
-  <img src="assets/lucky/desktop/stack.svg" width="100%" alt="Animated technology constellation">
+  <img src="assets/technology/stack.svg" width="100%" alt="Animated technology constellation">
   <p><sub>THE TOOLKIT IS ALWAYS EVOLVING · SELECTED TECHNOLOGIES</sub></p>
   <marquee behavior="scroll" direction="left" scrollamount="5">
     <img src="https://skillicons.dev/icons?i=ts,js,html,css,python,java,lua,react,vite,nextjs,tailwind,nodejs" alt="Programming and frontend technology logos">
@@ -91,8 +91,8 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
 
 <div align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/lucky/mobile/ai-workflow.svg">
-    <img src="assets/lucky/desktop/ai-workflow.svg" width="100%" alt="Animated human-led AI workflow">
+    <source media="(max-width: 600px)" srcset="assets/ai-workflow/mobile.svg">
+    <img src="assets/ai-workflow/desktop.svg" width="100%" alt="Animated human-led AI workflow">
   </picture>
 </div>
 
@@ -117,7 +117,7 @@ AI supports the process; creative direction, verification, and final decisions r
 ## Contribution Arcade
 
 <div align="center">
-  <img src="assets/lucky/desktop/arcade.svg" width="100%" alt="Contribution Arcade">
+  <img src="assets/arcade/header.svg" width="100%" alt="Contribution Arcade">
   <h3>INSERT COIN · YOUR CONTRIBUTIONS IN MOTION</h3>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake-dark.svg">
@@ -153,10 +153,10 @@ AI supports the process; creative direction, verification, and final decisions r
   <a href="https://www.linkedin.com/in/luckypraditya/"><img src="https://img.shields.io/badge/LinkedIn-201C19?style=for-the-badge&logo=linkedin&logoColor=CABFB3" alt="LinkedIn"></a>
 </div>
 <div align="center">
-  <img src="assets/lucky/desktop/connect.svg" width="100%" alt="Connect across platforms">
+  <img src="assets/social/connect-header.svg" width="100%" alt="Connect across platforms">
 </div>
 
 <div align="center">
-  <img src="assets/footer.svg" width="100%" alt="Thank you for visiting">
+  <img src="assets/profile/footer.svg" width="100%" alt="Thank you for visiting">
   <sub>Designing ideas · Building experiences · Exploring what's next</sub>
 </div>
