@@ -67,12 +67,12 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
 ## Technology Stack
 
 <div align="center">
+  <img src="assets/technology/stack.svg" width="100%" alt="Selected technology stack">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/ai-workflow/mobile.svg">
     <img src="assets/ai-workflow/desktop.svg" width="100%" alt="Technology and AI workflow visual">
   </picture>
 </div>
-
 ---
 
 ## AI Workflow
