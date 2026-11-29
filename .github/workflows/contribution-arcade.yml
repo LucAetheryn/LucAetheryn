@@ -1,5 +1,9 @@
 name: Generate Contribution Arcade
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/contribution-arcade.yml"
   schedule:
     - cron: "17 0 * * *"
   workflow_dispatch:
@@ -10,9 +14,11 @@ concurrency:
   cancel-in-progress: false
 jobs:
   generate:
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
       - name: Generate Pac-Man and Breakout contribution games
         uses: abozanona/pacman-contribution-graph@main
         with:
@@ -25,7 +31,19 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
-      - name: Publish generated SVGs
+      - name: Generate 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: LucAetheryn
+      - name: Collect 3D SVGs
+        shell: bash
+        run: |
+          mkdir -p dist
+          test -d profile-3d-contrib
+          find profile-3d-contrib -maxdepth 1 -type f -name "*.svg" -exec cp {} dist/ \;
+          test -n "$(find profile-3d-contrib -maxdepth 1 -type f -name "*.svg" -print -quit)"
+      - name: Publish arcade assets
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
