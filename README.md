@@ -49,7 +49,7 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
 ### Personal Project
 
 <div align="center">
-  <a href="https://github.com/LucAetheryn/LucAetheryn">
+  <a href="https://github.com/LucAetheryn/lucky-praditya">
     <img src="assets/project-personal.svg" width="100%" alt="Open Lucky Praditya personal project">
   </a>
 </div>
