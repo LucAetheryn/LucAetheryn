@@ -137,7 +137,7 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
 ## Contribution Arcade
 
 <div align="center">
-  <img src="assets/arcade/header.svg" width="100%" alt="Contribution Arcade">
+  <img src="assets/header/arcade/dekstop.svg" width="100%" alt="Contribution Arcade">
   <h3>INSERT COIN · YOUR CONTRIBUTIONS IN MOTION</h3>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake-dark.svg">
