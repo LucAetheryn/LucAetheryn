@@ -44,7 +44,6 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
     <img src="assets/desktop/journey.svg" alt="Personal evolution journey: Discover, Learn, Experiment, Create, Evolve" width="100%">
   </picture>
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/mobile/timeline.svg">
     <img src="assets/timeline.svg" alt="Learning and creative journey timeline" width="100%">
   </picture>
 </div>
