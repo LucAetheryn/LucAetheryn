@@ -43,7 +43,7 @@
 <rect width="1200" height="230" rx="24" fill="url(#bg)" stroke="#51483f"/>
 <g clip-path="url(#vp)">
 <path d="M0 2H1200" stroke="url(#flow)" stroke-width="3" stroke-dasharray="18 16"><animate attributeName="stroke-dashoffset" from="0" to="-136" dur="4s" repeatCount="indefinite"/></path>
-<text x="32" y="34" fill="#9B9085" font-family="monospace" font-size="12" letter-spacing="4">LUC AETHERYN / DEVELOPMENT &amp; CREATIVE TOOLKIT</text>
+<text x="32" y="34" fill="#9B9085" font-family="monospace" font-size="12" letter-spacing="4">LUCKY PRADITYA / DEVELOPMENT &amp; CREATIVE TOOLKIT</text>
 
 <g mask="url(#fade)">
 <g><animateTransform attributeName="transform" type="translate" from="0 0" to="-1100 0" dur="29.3s" repeatCount="indefinite"/><use href="#row1"/><use href="#row1" x="1100"/></g>
