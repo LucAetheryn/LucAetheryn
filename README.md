@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="assets/Banner_Lucky_Praditya.svg" alt="Lucky Praditya — Visual & AI Engineer Enthusiast" width="100%">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/mobile/header.svg">
+    <img src="assets/Banner_Lucky_Praditya.svg" alt="Lucky Praditya — Visual & AI Engineer Enthusiast" width="100%">
+  </picture>
   <sub>VISUAL THINKING &nbsp; / &nbsp; DIGITAL MAKING &nbsp; / &nbsp; CONTINUOUS LEARNING</sub>
 </div>
 
