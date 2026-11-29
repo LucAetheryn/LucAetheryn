@@ -24,7 +24,7 @@ I enjoy translating ideas into visual identities, interfaces, and digital produc
 
 ## Selected Projects
 
-<div align="center"><img src="assets/projects.svg" width="100%" alt="Projects and experiments"></div>
+<div align="center"><img src="assets/projects.svg" width="100%" alt="Projects and experiments"><img src="assets/project-cards.svg" width="100%" alt="Seven personal projects"></div>
 
 | Project | Focus |
 |---|---|
@@ -42,7 +42,7 @@ I enjoy translating ideas into visual identities, interfaces, and digital produc
 
 ## Technology Stack
 
-<div align="center"><img src="assets/toolkit.svg" width="100%" alt="Technology and creative toolkit"></div>
+<div align="center"><img src="assets/toolkit.svg" width="100%" alt="Technology and creative toolkit"><img src="assets/tech-stack-matrix.svg" width="100%" alt="Technology stack matrix"></div>
 
 **Languages** · TypeScript · JavaScript · HTML · CSS · Python · Java · Lua
 
@@ -83,8 +83,8 @@ I enjoy translating ideas into visual identities, interfaces, and digital produc
 <div align="center">
   <img src="assets/arcade.svg" width="100%" alt="Contribution arcade">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucAetheryn/LuckyPraditya/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LucAetheryn/LuckyPraditya/output/github-snake.svg">
     <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake.svg" width="100%" alt="GitHub contribution snake">
   </picture>
 </div>
