@@ -26,3 +26,24 @@ jobs:
           TIME_ZONE: "Asia/Jakarta"
           THEME: "tokyonight"
           ANIMATION: "rise"
+      - name: Sync latest generated files
+        run: git pull --rebase origin main
+      - name: Recolor cards to brand palette
+        run: |
+          for f in profile-summary-card-output/tokyonight/*.svg; do
+            sed -i \
+              -e 's/stroke="#1a1b27"/stroke="#46413C"/gI' \
+              -e 's/#1a1b27/#171512/gI' \
+              -e 's/#70a5fd/#CABFB3/gI' \
+              -e 's/#38bdae/#E4DAD0/gI' \
+              -e 's/#bf91f3/#9B9085/gI' \
+              -e 's/rx="5" ry="5"/rx="12" ry="12"/g' \
+              "$f"
+          done
+      - name: Commit recolored cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-summary-card-output
+          git diff --cached --quiet || git commit -m "style: recolor profile summary cards"
+          git push origin HEAD:main
