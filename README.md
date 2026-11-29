@@ -30,7 +30,12 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
 
 ---
 
-## Journey
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/header/journey/mobile.svg">
+    <img src="assets/header/journey/dekstop.svg" width="100%" alt="Journey section header">
+  </picture>
+</div>
 
 <div align="center">
   <picture>
@@ -42,13 +47,23 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
 
 ---
 
-## Selected Projects
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/header/personal projects/mobile.svg">
+    <img src="assets/header/personal projects/dekstop.svg" width="100%" alt="Personal projects section header">
+  </picture>
+</div>
 
 <div align="center">
   <a href="https://github.com/LucAetheryn/Lucky-praditya"><img src="assets/projects/personal.svg" width="100%" alt="Lucky Praditya personal project"></a>
 </div>
 
-### Stellar Universe — Organization Projects
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/header/stellar universe projects/mobile.svg">
+    <img src="assets/header/stellar universe projects/dekstop.svg" width="100%" alt="Stellar Universe organization projects header">
+  </picture>
+</div>
 
 I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These projects belong to the organization, separate from my personal project.
 
@@ -64,7 +79,12 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
 
 ---
 
-## Technology Stack
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/header/technology stack/mobile.svg">
+    <img src="assets/header/technology stack/dekstop.svg" width="100%" alt="Technology Stack section header">
+  </picture>
+</div>
 
 <div align="center">
   <img src="assets/technology/stack.svg" width="100%" alt="Selected technology stack">
@@ -75,7 +95,12 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
 </div>
 ---
 
-## AI Workflow
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/header/ai workflow/mobile.svg">
+    <img src="assets/header/ai workflow/dekstop.svg" width="100%" alt="AI Workflow section header">
+  </picture>
+</div>
 
 <div align="center">
   <picture>
@@ -90,7 +115,12 @@ AI supports the process; creative direction, verification, and final decisions r
 
 ---
 
-## GitHub Activity
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/header/github activity/mobile.svg">
+    <img src="assets/header/github activity/dekstop.svg" width="100%" alt="GitHub Activity section header">
+  </picture>
+</div>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="GitHub profile details">
