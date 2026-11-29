@@ -93,6 +93,13 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
     <img src="assets/ai-workflow/desktop.svg" width="100%" alt="Technology and AI workflow visual">
   </picture>
 </div>
+
+<div align="center">
+<picture>
+    <source media="(max-width: 600px)" srcset="assets/marquee/mobile.svg">
+    <img src="assets/marquee/dekstop.svg" width="100%" alt="Technology and Creative Tools Marquee">
+  </picture>
+</div>
 ---
 
 <div align="center">
@@ -103,15 +110,11 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
 </div>
 
 <div align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/ai-workflow/mobile.svg">
-    <img src="assets/ai-workflow/desktop.svg" width="100%" alt="Animated human-led AI workflow">
+    <picture>
+    <source media="(max-width: 600px)" srcset="assets/ai-toolbox/mobile.svg">
+    <img src="assets/ai-toolbox/dekstop.svg" width="100%" alt="AI Toolbox">
   </picture>
 </div>
-
-*Explore → Prototype → Refine → Build.*
-
-AI supports the process; creative direction, verification, and final decisions remain human-led.
 
 ---
 
@@ -131,7 +134,6 @@ AI supports the process; creative direction, verification, and final decisions r
 </div>
 
 ---
-
 ## Contribution Arcade
 
 <div align="center">
