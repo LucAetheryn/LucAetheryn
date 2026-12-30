@@ -64,6 +64,10 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
 </div>
 
 <div align="center">
+  <a href="https://github.com/LucAetheryn/Sonavia"><img src="assets/projects/sonavia.svg" width="100%" alt="Sonavia — personal music player for Android"></a>
+</div>
+
+<div align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/header/stellar universe projects/mobile.svg">
     <img src="assets/header/stellar universe projects/dekstop.svg" width="100%" alt="Stellar Universe organization projects header">
