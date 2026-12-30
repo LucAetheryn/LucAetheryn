@@ -3,7 +3,7 @@
     <source media="(max-width: 600px)" srcset="assets/brand/Banner_Lucky_Praditya.svg">
     <img src="assets/brand/Banner_Lucky_Praditya.svg" alt="Lucky Praditya — Visual & AI Engineer Enthusiast" width="100%">
   </picture>
-  <sub>VISUAL THINKING &nbsp; / &nbsp; DIGITAL MAKING &nbsp; / &nbsp; CONTINUOUS LEARNING</sub>
+  <img src="assets/text/tagline.svg" width="100%" alt="Visual thinking / Digital making / Continuous learning">
 </div>
 
 <div align="center">
@@ -18,16 +18,9 @@
   </picture>
 </div>
 
-Hello, I'm **Lucky Praditya** — a Visual & AI Engineer Enthusiast exploring the intersection of visual design, technology, and AI.
-
-I translate ideas into visual identities, interfaces, and digital products. My process moves between creative direction, UI/UX exploration, frontend development, and AI-assisted experimentation.
-
-I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. My personal work is presented separately from projects developed within the organization.
-
-- Visual design and digital brand experiences.
-- Frontend development and product interface implementation.
-- AI-assisted workflows, rapid prototyping, and creative engineering.
-- Building independent digital products through thoughtful iteration.
+<div align="center">
+  <img src="assets/text/about.svg" width="100%" alt="Hello, I&#x27;m Lucky Praditya — a Visual &amp; AI Engineer Enthusiast exploring the intersection of visual design, technology, and AI. I translate ideas into visual identities, interfaces, and digital products. My process moves between creative direction, UI/UX exploration, frontend development, and AI-assisted experimentation. I&#x27;m the Founder of Stellar Universe. My personal work is presented separately from projects developed within the organization. - Visual design and digital brand experiences. Frontend development and product interface implementation. AI-assisted workflows, rapid prototyping, and creative engineering. Building independent digital products through thoughtful iteration.">
+</div>
 
 <div align="center">
   <img src="assets/line.svg" width="100%" alt="">
@@ -60,11 +53,8 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
 </div>
 
 <div align="center">
-  <a href="https://lucaetheryn.github.io/lucky-praditya/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAb21jcAV5fsBleHRuA2FlbQIxMQBwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp7dEcfi9RstJzuDoKOFm6-D6c5kG_rYVM1ZLIx8UAvyET56fM8XXzzPkcDVr_aem_0wnOXxbgsuyTsOojNfOqBA"><img src="assets/projects/personal.svg" width="100%" alt="Lucky Praditya personal project"></a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/LucAetheryn/Sonavia"><img src="assets/projects/sonavia.svg" width="100%" alt="Sonavia — personal music player for Android"></a>
+  <a href="https://lucaetheryn.github.io/lucky-praditya/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAb21jcAV5fsBleHRuA2FlbQIxMQBwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp7dEcfi9RstJzuDoKOFm6-D6c5kG_rYVM1ZLIx8UAvyET56fM8XXzzPkcDVr_aem_0wnOXxbgsuyTsOojNfOqBA"><img src="assets/projects/personal.svg" width="48%" alt="Lucky Praditya personal project"></a>
+  <a href="https://github.com/LucAetheryn/Sonavia"><img src="assets/projects/sonavia.svg" width="48%" alt="Sonavia — personal music player for Android"></a>
 </div>
 
 <div align="center">
@@ -74,7 +64,9 @@ I'm the **Founder of [Stellar Universe](https://github.com/StellarUniverse)**. M
   </picture>
 </div>
 
-I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These projects belong to the organization, separate from my personal project.
+<div align="center">
+  <a href="https://github.com/StellarUniverse"><img src="assets/text/stellar.svg" width="100%" alt="I&#x27;m the Founder of Stellar Universe. These projects belong to the organization, separate from my personal project."></a>
+</div>
 
 <div align="center">
   <img src="assets/projects/stellar-universe.svg" width="48%" alt="Stellar Universe — in development">
@@ -155,7 +147,7 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
 
 <div align="center">
   <img src="assets/header/arcade/dekstop.svg" width="100%" alt="Contribution Arcade">
-  <h3>INSERT COIN · YOUR CONTRIBUTIONS IN MOTION</h3>
+  <img src="assets/text/insert-coin.svg" width="100%" alt="Insert coin: your contributions in motion">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/github-snake.svg">
@@ -174,7 +166,7 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
   <img src="https://raw.githubusercontent.com/LucAetheryn/LucAetheryn/output/profile-night-view.svg" width="100%" alt="3D GitHub contribution landscape">
 </div>
 
-<sub>Contribution Snake, Pac-Man, Breakout, and the 3D contribution landscape are generated automatically by GitHub Actions.</sub>
+<div align="center"><img src="assets/text/arcade-note.svg" width="100%" alt="Generated automatically by GitHub Actions"></div>
 
 <div align="center">
   <img src="assets/line.svg" width="100%" alt="">
@@ -205,5 +197,5 @@ I'm the Founder of [Stellar Universe](https://github.com/StellarUniverse). These
 
 <div align="center">
   <img src="assets/profile/footer.svg" width="100%" alt="Thank you for visiting">
-  <sub>Designing ideas · Building experiences · Exploring what's next</sub>
+  <img src="assets/text/footer-tagline.svg" width="100%" alt="Designing ideas, building experiences, exploring what&#x27;s next">
 </div>
